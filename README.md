@@ -37,7 +37,7 @@ Contributions should include a clear use case, reproducible steps, software/vers
 
 ## Licensing
 
-Review the repository's license files and notices before reuse. Code, documentation, third-party references, fonts, and other assets may have different terms. Do not assume that third-party standards or assets are relicensed by this project.
+No repository-level license file was visible in the current root contents when this README was reviewed. Until an explicit license and notices are committed, reuse and redistribution are not granted by default. Third-party standards, references, fonts, and assets remain subject to their own terms.
 
 ## Maintainer
 
